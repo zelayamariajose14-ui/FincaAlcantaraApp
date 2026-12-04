@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Finca Alcántara",
+    "slug": "FincaAlcantaraApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#5c3a21",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png",
+      "name": "Finca Alcántara",
+      "shortName": "Alcántara",
+      "description": "Gestión de asistencia, pesaje de café y planilla semanal para Finca Alcántara",
+      "lang": "es",
+      "display": "standalone",
+      "themeColor": "#5c3a21",
+      "backgroundColor": "#fcfbfa"
+    }
+  }
+}
